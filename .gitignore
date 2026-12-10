@@ -1,0 +1,32 @@
+# R environment
+renv/library/
+renv/staging/
+renv/local/
+renv/cellar/
+renv/sandbox/
+.Rproj.user/
+.Rhistory
+.RData
+*.RData
+rosm.cache/
+
+# Not for release
+/_not_for_release/
+/_local/
+
+# Built by run_all.R: de-identified panel, workspace, on-screen plots
+/Data/processed/
+
+# Downloaded by Code/00_download_inputs.R (Dataverse panel version 1; GADM 3.6,
+# which may not be redistributed without GADM's permission)
+/Data/raw/bihar_panel_v1.dta
+/Data/raw/gadm36_ind_1_sf.rds
+/Data/raw/gadm36_ind_2_sf.rds
+
+# Identifiable survey data, the sampling plan (names sampled villages), the
+# authors' working panel and third-party reports: read only by Code/provenance/
+/Data/raw/not_shipped/
+
+# OS / editor
+.DS_Store
+*~

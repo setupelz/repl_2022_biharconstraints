@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this replication archive, please cite the article below."
+title: "Replication archive for: Supply preferences and productive electricity use constraints among micro and small enterprises in Bihar, India"
+authors:
+  - family-names: Pelz
+    given-names: Setu
+  - family-names: Aklin
+    given-names: Michael
+  - family-names: Urpelainen
+    given-names: Johannes
+license: MIT
+identifiers:
+  - type: doi
+    value: 10.7910/DVN/3N6BI0
+    description: "Bihar Firm Survey data, Harvard Dataverse"
+  - type: doi
+    value: 10.17605/OSF.IO/AKSWJ
+    description: "Pre-analysis plan (EGAP 20200312AA)"
+preferred-citation:
+  type: article
+  title: "Supply preferences and productive electricity use constraints among micro and small enterprises in Bihar, India"
+  authors:
+  - family-names: Pelz
+    given-names: Setu
+  - family-names: Aklin
+    given-names: Michael
+  - family-names: Urpelainen
+    given-names: Johannes
+  journal: "Energy for Sustainable Development"
+  volume: 67
+  start: 151
+  end: 162
+  year: 2022
+  doi: 10.1016/j.esd.2022.01.004
