@@ -1,5 +1,9 @@
 # Supply preferences and productive electricity use constraints among micro and small enterprises in Bihar, India
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25122642.svg)](https://doi.org/10.5281/zenodo.25122642)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25122642 (all versions).
+
 Replication archive for Pelz, S., Aklin, M. and Urpelainen, J. (2022). Supply preferences and productive electricity use constraints among micro and small enterprises in Bihar, India. *Energy for Sustainable Development* 67, 151-162. https://doi.org/10.1016/j.esd.2022.01.004
 
 Survey data: Harvard Dataverse, "Bihar Firm Survey", https://doi.org/10.7910/DVN/3N6BI0 (CC0 1.0). Pre-analysis plan: EGAP 20200312AA, https://doi.org/10.17605/OSF.IO/AKSWJ. How to cite: `CITATION.cff`. Replication notes: `REPLICATION.md`.
